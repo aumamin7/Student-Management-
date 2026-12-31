@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <% let pcount=0, fcount=0;
+        for(let i=0; i<students.length; i++){
+            if(students[i].feesPaid){
+                pcount++;
+            }else{
+                fcount++;
+            }
+        }
+    %>
+    <h1>Total Number of Students: <%= students.length %></h1>
+    <h1>Total Number of Students who paid fees: <%= pcount %></h1>
+    <h1>Total Number of Students who did not pay fees: <%= fcount %></h1>
+</body>
+</html>
